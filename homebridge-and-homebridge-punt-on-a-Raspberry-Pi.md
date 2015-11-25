@@ -1,5 +1,4 @@
 Homebridge-punt is a Plugin for the [homebridge](https://github.com/nfarina/homebridge) server that emulates the iOS HomeKit API.
-
 If you are new to Raspberry Pi / Raspbian, please first read the documentation [here](https://www.raspberrypi.org/documentation/linux/).
 
 ## Basic setup
