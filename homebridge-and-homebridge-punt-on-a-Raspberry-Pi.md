@@ -325,9 +325,6 @@ uname -a
 gcc --version
 ```
 ```sh
-package.json
-```
-```sh
 ERR! messages
 ...
 ```
