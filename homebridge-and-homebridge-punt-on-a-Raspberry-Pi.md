@@ -186,7 +186,7 @@ Add `config-punt.json` into your directory `.homebridge/plugins/homebridge-punt`
 
 ### Test Homebridge
 
-Set `simulator mode` in the config-punt.json, in order to test the installation without connecting to the fhem-server.
+Set the `simulator mode` in the config-punt.json, in order to test the installation without connecting to the fhem-server.
 
 ```sh
   "gateway": {
@@ -217,7 +217,6 @@ Define ```config-punt.json``` for your Application.
 
 Validate your config-punt.json [here](http://jsonlint.com/)
 
-
 ## Updates
 
 **Node/npm Update**
@@ -233,18 +232,16 @@ sudo n latest
 sudo npm install npm -g
 ````
 
-**Hombridge Update**
-
-```js
-cd homebridge
-git reset --hard
-git pull
-```
-
-The package.json is also updated, therefore remove the unneeded dependencies again.
+**Homebridge Update**
 
 ```sh
-npm update
+sudo npm install -g homebridge
+```
+
+**Homebridge-punt Update**
+
+```sh
+sudo npm install -g homebridge-punt
 ```
 
 ## Troubleshooting
