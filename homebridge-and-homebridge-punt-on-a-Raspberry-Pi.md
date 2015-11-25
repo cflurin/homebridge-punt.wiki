@@ -89,134 +89,100 @@ This is required by the `mdns` package in `HAP-NodeJS` library.
 sudo apt-get install libavahi-compat-libdnssd-dev
 ```
 
-## Download Homebridge
+## Install homebridge
 
 ```sh
-git clone https://github.com/nfarina/homebridge.git
-cd homebridge
+npm install -g homebridge
 ```
 
-## Install Homebridge
-
-Remove all dependencies you don't need in package.json:
-
-```js
-"ad2usb": "git+https://github.com/alistairg/node-ad2usb.git#local",
-"carwingsjs": "0.0.x",
-"chokidar": "^1.0.5",
-"eibd": "^0.3.1",
-"elkington": "kevinohara80/elkington",
-"harmonyhubjs-client": "^1.1.4",
-"harmonyhubjs-discover": "git+https://github.com/swissmanu/harmonyhubjs-discover.git",
-"lifx-api": "^1.0.1",
-"lifx": "git+https://github.com/magicmonkey/lifxjs.git",
-"node-hue-api": "^1.0.5",
-"node-icontrol": "^0.1.4",
-"node-milight-promise": "0.0.x",
-"tough-cookie": "^2.0.0",
-"sonos": "0.8.x",
-"telldus-live": "0.2.x",
-"teslams": "1.0.1",
-"unofficial-nest-api": "git+https://github.com/hachidorii/unofficial_nodejs_nest.git#d8d48edc952b049ff6320ef99afa7b2f04cdee98",
-"wemo": "0.2.x",
-"wink-js": "0.0.5",
-"komponist" : "0.1.0",
-"yamaha-nodejs": "0.4.x",
-```
-
-**Note:** node 4.x.x only works removing at least
+## Install homebridge-punt
 
 ```sh
-"harmonyhubjs-client": "^1.1.4",
-"harmonyhubjs-discover": "git+https://github.com/swissmanu/harmonyhubjs-discover.git",
+npm install -g homebridge-punt
 ```
-**Update 2015-10-16:**
-Homebridge uses the new **hap-nodejs npm module**, thus the minimalist package.json looks like:
 
-```javascript
+You may have to use `sudo` depending on your system.
+
+### Configuration
+
+Add the punt-platform in config.json in your home directory inside `.homebridge`.
+
+```sh
 {
-  "name": "homebridge",
-  "description": "HomeKit support for the impatient",
-  "version": "0.1.1",
-  "scripts": {
-    "start": "DEBUG=* node app.js || true"
+  "bridge": {
+    "name": "Homebridge",
+    "username": "CC:22:3D:E3:CE:30",
+    "port": 51826,
+    "pin": "031-45-154"
   },
-  "repository": {
-    "type": "git",
-    "url": "git://github.com/nfarina/homebridge.git"
-  },
-  "license": "ISC",
-  "dependencies": {
-    "color": "0.10.x",
-    "hap-nodejs": "^0.0.2",
-    "mdns": "^2.2.4",
-    "node-persist": "0.0.x",
-    "q": "1.4.x",
-    "request": "2.49.x",
-    "xml2js": "0.4.x",
-    "xmldoc": "0.1.x",
-    "debug": "^2.2.0"
-  }
+  
+  "platforms": [
+    {
+      "platform" : "punt",
+      "name" : "punt"
+    }
+  ],           
+
+  "accessories": []
 }
 ```
 
-**Install**
+Add `config-punt.json` into your directory `.homebridge/plugins/homebridge-punt`.
 
 ```sh
-npm install
+{
+  "gateway": {
+    "name": "fhem",
+    "url": "127.0.0.1",
+    "port": "8083",
+    "auth": {"user": "foo", "password": "bar"},
+    "run": true,
+    "longpoll": true
+  },
+    
+  "simulator": {
+    "run": true,
+    "port": "4080"
+  },
+  
+  "monitor": {
+    "run": true,
+    "port": "8081"
+  },
+  
+  "accessories": [
+    {
+      "name": "alarm_control",
+      "service": "Switch"
+    },
+    {
+      "name": "temp_control",
+      "service": "Switch"
+    },
+    {
+      "name": "flex_lamp",
+      "service": "Outlet"
+    },
+    {
+      "name": "garden_door",
+      "service": "ContactSensor"
+    },
+    {
+      "name": "local_weather",
+      "service": "TemperatureSensor"
+    },
+    {
+      "name": "led_bulb",
+      "service": "Lightbulb"
+    },
+    {
+      "name": "bathroom_blind",
+      "service": "WindowCovering",
+      "operationmode": "venetian"
+    }
+  ]
+}
 ```
-
-The installation - depending on your package.json - should end with messages like:
-```sh
-debug@2.2.0 node_modules/debug
-└── ms@0.7.1
-
-node-persist@0.0.6 node_modules/node-persist
-├── q@1.1.2
-└── mkdirp@0.3.5
-
-color@0.10.1 node_modules/color
-├── color-convert@0.5.3
-└── color-string@0.3.0 (color-name@1.0.1)
-
-xmldoc@0.1.4 node_modules/xmldoc
-└── sax@0.6.1
-
-request@2.49.0 node_modules/request
-├── aws-sign2@0.5.0
-├── forever-agent@0.5.2
-├── caseless@0.8.0
-├── tunnel-agent@0.4.1
-├── oauth-sign@0.5.0
-├── stringstream@0.0.4
-├── json-stringify-safe@5.0.1
-├── mime-types@1.0.2
-├── qs@2.3.3
-├── node-uuid@1.4.3
-├── form-data@0.1.4 (mime@1.2.11, async@0.9.2)
-├── combined-stream@0.0.7 (delayed-stream@0.0.5)
-├── http-signature@0.10.1 (assert-plus@0.1.5, ctype@0.5.3, asn1@0.1.11)
-├── bl@0.9.4 (readable-stream@1.0.33)
-└── hawk@1.1.1 (cryptiles@0.2.2, boom@0.4.2, sntp@0.2.4, hoek@0.9.1)
-
-xml2js@0.4.12 node_modules/xml2js
-├── sax@1.1.3
-└── xmlbuilder@3.1.0 (lodash@3.10.1)
-
-mdns@2.2.10 node_modules/mdns
-├── bindings@1.2.1
-└── nan@2.0.9
-
-HAP-NodeJS@0.0.1 node_modules/HAP-NodeJS
-├── node-persist@0.0.3 (q@1.1.2, mkdirp@0.3.5)
-├── curve25519@1.1.0 (bindings@1.2.1, nan@2.0.9)
-├── srp@0.2.0 (bignum@0.11.0)
-└── ed25519@0.0.3 (bindings@1.2.1, nan@2.0.9)
-```
-
-**>>> If you get ERR, goto Troubleshooting before you continue.**
-
-Ready?
 
 **Test Homebridge**
 
