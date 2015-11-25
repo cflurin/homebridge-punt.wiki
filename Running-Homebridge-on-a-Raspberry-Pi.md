@@ -335,5 +335,4 @@ ERR! messages
 * [nodejs.org](https://nodejs.org/en/)
 * [npm](https://www.npmjs.com/)
 * [Raspberry Pi](https://www.raspberrypi.org/)
-* HomeKit:
 * [Siri commands](http://www.apple.com/ios/siri/)
