@@ -183,7 +183,7 @@ Add `config-punt.json` into your directory `.homebridge/plugins/homebridge-punt`
 
 ### Test Homebridge
 
-Deactivate the Fhem-Gateway ("run": false) in config-punt.json in order to test the installation without connecting to the Fhem-Server.
+Deactivate the gateway ("run": false) in config-punt.json in order to test the installation without connecting to the Fhem-Server.
 
 ```sh
   "gateway": {
