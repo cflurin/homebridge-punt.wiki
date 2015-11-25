@@ -199,13 +199,13 @@ Set the `simulator mode` in the config-punt.json, in order to test the installat
   },
 ```
 
-start homebridge
+**start homebridge**
 
 ```sh
 homebridge
 ```
 
-stop homebridge
+**stop homebridge**
 
 ```sh
 ctrl+c
