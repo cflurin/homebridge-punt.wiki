@@ -184,15 +184,25 @@ Add `config-punt.json` into your directory `.homebridge/plugins/homebridge-punt`
 }
 ```
 
-**Test Homebridge**
+### Test Homebridge
 
-Download "config-fake.json" to the homebridge folder and "FakeOutlet.js" to the accessories folder.
-Rename config-fake.json to config.json.
+Set `simulator mode` in the config-punt.json, in order to test the installation without connecting to the fhem-server.
+
+```sh
+  "gateway": {
+    "name": "fhem",
+    "url": "127.0.0.1",
+    "port": "8083",
+    "auth": {"user": "foo", "password": "bar"},
+    "run": false,
+    "longpoll": true
+  },
+```
 
 start homebridge
 
 ```sh
-npm run start
+homebridge
 ```
 
 stop homebridge
@@ -203,13 +213,10 @@ ctrl+c
 
 **Use Homebridge**
 
-Define ```config.json``` for your Application.
+Define ```config-punt.json``` for your Application.
 
-Validate your config.json [here](http://jsonlint.com/)
+Validate your config-punt.json [here](http://jsonlint.com/)
 
-```sh
-npm run start
-```
 
 ## Updates
 
