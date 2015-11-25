@@ -1,11 +1,6 @@
-### IMPORTANT
+Homebridge-punt is a Plugin for the [homebridge](https://github.com/nfarina/homebridge) NodeJS server that emulates the iOS HomeKit API.
 
-**The latest homebridge Version uses homebridge Plugins. This `Homebridge Installation` works only with the old Version.**
-
-In order to optimize the time-consuming installation on a Raspberry Pi we can remove all unneeded dependencies. If you are new to Raspberry Pi / Raspbian, please first read the documentation [here](https://www.raspberrypi.org/documentation/linux/).
-
-**Tested with Wheezy and Jessie.**
-
+If you are new to Raspberry Pi / Raspbian, please first read the documentation [here](https://www.raspberrypi.org/documentation/linux/).
 
 ## Basic setup
 
