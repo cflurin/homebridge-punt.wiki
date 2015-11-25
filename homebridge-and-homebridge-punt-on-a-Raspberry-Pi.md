@@ -92,16 +92,14 @@ sudo apt-get install libavahi-compat-libdnssd-dev
 ## Install homebridge
 
 ```sh
-npm install -g homebridge
+sudo npm install -g homebridge
 ```
 
 ## Install homebridge-punt
 
 ```sh
-npm install -g homebridge-punt
+sudo npm install -g homebridge-punt
 ```
-
-You may have to use `sudo` depending on your system.
 
 ### Configuration
 
