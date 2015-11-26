@@ -1,4 +1,4 @@
-There are many ways to start Homebridge (a node application) automatically when you turn on your Raspberry Pi. Using PM2 (Process Manager 2) is quite easy.
+There are many ways to start Homebridge (a node application) automatically when you turn on your Raspberry Pi. PM2 (Process Manager 2) is a quite easy solution.
 
 ### Install PM2
 
