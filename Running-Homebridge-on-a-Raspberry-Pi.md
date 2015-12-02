@@ -1,4 +1,3 @@
-Homebridge-punt is a Plugin for the [homebridge](https://github.com/nfarina/homebridge) server that emulates the iOS HomeKit API.
 If you are new to Raspberry Pi / Raspbian, please first read the documentation [here](https://www.raspberrypi.org/documentation/linux/).
 
 ## Basic setup
@@ -125,61 +124,6 @@ Add the punt-platform in config.json in your home directory inside `.homebridge`
 ```
 
 Add `config-punt.json` into your directory `.homebridge/plugins/homebridge-punt`.
-
-```sh
-{
-  "gateway": {
-    "name": "fhem",
-    "url": "127.0.0.1",
-    "port": "8083",
-    "auth": {"user": "foo", "password": "bar"},
-    "run": true,
-    "longpoll": true
-  },
-    
-  "simulator": {
-    "run": true,
-    "port": "4080"
-  },
-  
-  "monitor": {
-    "run": true,
-    "port": "8081"
-  },
-  
-  "accessories": [
-    {
-      "name": "alarm_control",
-      "service": "Switch"
-    },
-    {
-      "name": "temp_control",
-      "service": "Switch"
-    },
-    {
-      "name": "flex_lamp",
-      "service": "Outlet"
-    },
-    {
-      "name": "garden_door",
-      "service": "ContactSensor"
-    },
-    {
-      "name": "local_weather",
-      "service": "TemperatureSensor"
-    },
-    {
-      "name": "led_bulb",
-      "service": "Lightbulb"
-    },
-    {
-      "name": "bathroom_blind",
-      "service": "WindowCovering",
-      "operationmode": "venetian"
-    }
-  ]
-}
-```
 
 ### Test Homebridge
 
