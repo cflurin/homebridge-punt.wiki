@@ -176,13 +176,13 @@ sudo npm install npm -g
 **Homebridge Update**
 
 ```sh
-sudo npm install -g homebridge
+sudo npm update -g homebridge
 ```
 
 **Homebridge-punt Update**
 
 ```sh
-sudo npm install -g homebridge-punt
+sudo npm update -g homebridge-punt
 ```
 
 ## Troubleshooting
