@@ -278,5 +278,6 @@ ERR! messages
 * [node-arm](http://node-arm.herokuapp.com/)
 * [nodejs.org](https://nodejs.org/en/)
 * [npm](https://www.npmjs.com/)
+* [avahi](http://avahi.org/)
 * [Raspberry Pi](https://www.raspberrypi.org/)
 * [Siri commands](http://www.apple.com/ios/siri/)
