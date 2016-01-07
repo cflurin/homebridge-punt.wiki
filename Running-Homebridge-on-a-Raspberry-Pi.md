@@ -170,7 +170,7 @@ sudo n latest
 ```
 
 ```sh
-sudo npm install npm -g
+sudo npm install -g npm
 ````
 
 **Homebridge Update**
