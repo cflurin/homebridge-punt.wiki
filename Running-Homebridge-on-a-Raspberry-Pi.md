@@ -201,15 +201,13 @@ avahi-browse -t _http._tcp
 +  wlan0 IPv6 Homebridge       _hap._tcp         local
 +  wlan0 IPv4 Homebridge       _hap._tcp         local
 ```
-Homebridge not displayed? There might be an issue with your LAN/WLAN Layout.
-Try a simple Layout without Switches/Repeaters.
-A Wifi-Dongle instead of the Ethernet cable might help.
-
 **Tip:** Install _Discovery - Bonjour Browser_ on your iOS device.
 
 Run Discovery and see if HAP (_hap._tcp) shows up.
 
-Not found? See Tip 2 LAN/WLAN Layout.
+Homebridge not displayed? There might be an issue with your LAN/WLAN Layout.
+Try a simple Layout without Switches/Repeaters.
+A Wifi-Dongle instead of the Ethernet cable might help.
 
 **Tip:** Change config.json
 
