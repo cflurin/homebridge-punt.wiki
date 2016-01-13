@@ -187,19 +187,9 @@ sudo npm update -g homebridge-punt
 
 ## Troubleshooting
 
-**FAQ 1: I got ERR installing homebridge**
+**FAQ: The Homekit app (e.g. EVE) doesn't find Homebridge.**
 
-**Tip 1:** Try to reduce the dependencies to a minimum and run
-
-```sh
-npm cache clean
-npm install
-```
-again.
-
-**FAQ 2: The Homekit app (e.g. EVE) doesn't find Homebridge.**
-
-**Tip 2:** Install avahi-utlis
+**Tip:** Install avahi-utlis
 
 ```sh
 sudo apt-get install avahi-utils
@@ -215,13 +205,13 @@ Homebridge not displayed? There might be an issue with your LAN/WLAN Layout.
 Try a simple Layout without Switches/Repeaters.
 A Wifi-Dongle instead of the Ethernet cable might help.
 
-**Tip 3:** Install _Discovery - Bonjour Browser_ on your iOS device.
+**Tip:** Install _Discovery - Bonjour Browser_ on your iOS device.
 
 Run Discovery and see if HAP (_hap._tcp) shows up.
 
 Not found? See Tip 2 LAN/WLAN Layout.
 
-**Tip 4:** Change config.json
+**Tip:** Change config.json
 
 ```javascript
     "bridge": {
@@ -246,9 +236,9 @@ and run homebridge again.
 
 EVE will find the new Homebridge-02.
 
-**FAQ 3: Server error: Error: listen EADDRINUSE**
+**FAQ: Server error: Error: listen EADDRINUSE**
 
-**Tip 5:** Change the port number in config.json
+**Tip:** Change the port number in config.json
 
 ```javascript
     "bridge": {
