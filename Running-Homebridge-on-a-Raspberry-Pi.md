@@ -207,7 +207,12 @@ Run Discovery and see if HAP (_hap._tcp) shows up.
 
 Homebridge not displayed? There might be an issue with your LAN/WLAN Layout.
 Try a simple Layout without Switches/Repeaters.
-A Wifi-Dongle instead of the Ethernet cable might help.
+A Wifi adapter instead of the Ethernet cable might help.
+If using a WiFi adapter based on the popular Realtek 8192CU chipset, disable the WiFi power management:
+
+```
+echo "options 8192cu rtw_power_mgnt=0 rtw_enusbss=0" | sudo tee --append /etc/modprobe.d/8192cu.conf
+```
 
 **Tip:** Change config.json
 
