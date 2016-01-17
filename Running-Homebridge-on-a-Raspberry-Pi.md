@@ -209,8 +209,7 @@ Homebridge not displayed? There might be an issue with your LAN/WLAN Layout.
 Try a simple Layout without Switches/Repeaters.
 A Wifi adapter instead of the Ethernet cable might help.
 
-**Note:** If using a WiFi adapter based on the Realtek 8192CU chipset, disable the WiFi power management:
-
+**Note:** If using a WiFi adapter, disable the WiFi power management. Example for the Realtek 8192CU chipset:
 ```
 echo "options 8192cu rtw_power_mgnt=0 rtw_enusbss=0" | sudo tee --append /etc/modprobe.d/8192cu.conf
 ```
@@ -268,8 +267,6 @@ ERR! messages
 
 * [HomeBridge](https://github.com/nfarina/homebridge)
 * [HAP-NodeJS](https://github.com/KhaosT/HAP-NodeJS)
-* [blog.wia.io](http://blog.wia.io/installing-node-js-v4-0-0-on-a-raspberry-pi/)
-* [node-arm](http://node-arm.herokuapp.com/)
 * [nodejs.org](https://nodejs.org/en/)
 * [npm](https://www.npmjs.com/)
 * [avahi](http://avahi.org/)
