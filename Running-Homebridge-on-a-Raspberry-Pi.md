@@ -197,7 +197,7 @@ sudo apt-get install avahi-utils
 
 run
 ```sh
-avahi-browse -t _http._tcp
+avahi-browse -t _hap._tcp
 +  wlan0 IPv6 Homebridge       _hap._tcp         local
 +  wlan0 IPv4 Homebridge       _hap._tcp         local
 ```
