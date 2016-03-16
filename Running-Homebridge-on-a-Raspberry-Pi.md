@@ -60,7 +60,7 @@ sudo cp -R * /usr/local/
 or [via package manager as root from official repo](https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions)
 ```sh
 sudo apt-get install curl
-sudo curl --silent --location https://deb.nodesource.com/setup_4.x | bash -
+curl -sL https://deb.nodesource.com/setup_4.x | sudo -E bash -
 sudo apt-get install --yes nodejs
 ```
 
