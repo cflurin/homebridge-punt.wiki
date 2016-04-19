@@ -90,7 +90,7 @@ sudo apt-get install libavahi-compat-libdnssd-dev
 ## Install homebridge
 
 ```sh
-sudo npm install -g Homebridge --unsafe-perm 
+sudo npm install -g homebridge --unsafe-perm 
 ```
 
 ## Install homebridge-punt
