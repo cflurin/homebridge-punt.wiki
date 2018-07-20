@@ -125,7 +125,7 @@ Add the punt-platform in config.json in your home directory inside `.homebridge`
 
 Add `config-punt.json` into your directory `.homebridge/plugins/homebridge-punt`.
 
-### Test Homebridge
+### Test Homebridge
 
 Deactivate the gateway ("run": false) in config-punt.json in order to test the installation without connecting to the Fhem-Server.
 
@@ -185,7 +185,7 @@ sudo npm update -g homebridge
 sudo npm update -g homebridge-punt
 ```
 
-## Troubleshooting
+## Troubleshooting
 
 **FAQ: The Homekit app (e.g. EVE) doesn't find Homebridge.**
 
